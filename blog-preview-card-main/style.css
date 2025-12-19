@@ -1,0 +1,90 @@
+body {
+    background-color: hsl(47, 88%, 63%); 
+}
+
+.panel {
+    border-radius: 25px;
+    width: clamp(325px, 27vw, 380px);
+    background-color: hsl(0, 0%, 100%);
+    border: 1px solid black;
+    box-shadow: 7px 7px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.image {
+    width: 100%;
+    padding: 25px; 
+    box-sizing: border-box; 
+}
+
+.image img {
+    width: 100%; 
+    height: auto;
+    border-radius: 15px;
+    display: block;
+}
+
+.mybutton {
+    height: 30px;
+    width: 80px;
+    border-style: hidden;
+    border-radius: 5px;
+    margin-left: 25px;
+    font-family: 'Figtree';
+    font-weight: 800;
+    background-color: hsl(47, 88%, 63%);
+    color: hsl(0, 0%, 7%);
+}
+
+.publication {
+    font-family: 'figtree';
+    font-size: 14px;
+    font-weight: 500;
+    padding: 0px 25px;
+    color: hsl(0, 0%, 7%);
+}
+
+.name {
+    font-family: 'figtree';
+    padding: 0px 25px;
+    font-weight: 800;
+    color: hsl(0, 0%, 7%);
+}
+
+.name:hover {
+    color: hsl(47, 88%, 63%);
+    cursor: pointer;
+}
+
+.content {
+    font-family: 'figtree';
+    font-size: 16px;
+    font-weight: 500;
+    padding: 0px 25px;
+    color: hsl(0, 0%, 42%);
+}
+
+.author img {
+    float: left;
+    height: 32px;
+    width: 32px;
+    padding-bottom: 23px;
+    padding-left: 25px;
+    margin-right: 12px;
+}
+.author p {
+    font-family: 'figtree';
+    font-size: 12px;
+    font-weight: 800;
+    padding: 10px;
+    color: hsl(0, 0%, 7%);
+}
+
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+    color: hsl(228, 45%, 44%); 
+}
